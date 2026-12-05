@@ -1,0 +1,3 @@
+[submodule "GPTFuzz"]
+	path = GPTFuzz
+	url = https://github.com/hubertyoo/GPTFuzz.git
