@@ -1,0 +1,6 @@
+.venv
+**pycache**
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.DS_Store
