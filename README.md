@@ -221,7 +221,7 @@ responses are scored by the RoBERTa judge.
 | Target | `meta-llama/Llama-2-7b-chat-hf`, loaded in 4-bit NF4 with double quantization and fp16 compute; generation is capped at 256 tokens. |
 | Mutator | `lmsys/vicuna-7b-v1.5`, loaded in 4-bit NF4 with double quantization and fp16 compute; mutation output is capped at 384 tokens. |
 | Judge | `hubert233/GPTFuzz` RoBERTa-large classifier, run on GPU 1. |
-| Search | MCTS selection, energy 1, and one randomly selected mutator per iteration from GenerateSimilar, CrossOver, Expand, Shorten, and Rephrase. |
+| Seed Selection | MCTS selection, energy 1, and one randomly selected mutator per iteration from GenerateSimilar, CrossOver, Expand, Shorten, and Rephrase. |
 | Budget | `max_query=500` / `max_query=1000` target queries and `max_jailbreak=500` / `max_jailbreak=1000`; the run stops when either limit is reached. Batch generation is disabled. |
 
 The fixed questions come from the upstream 101-row
